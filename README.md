@@ -6,6 +6,12 @@ stay right-to-left in real Microsoft Word and on paper.
 مهارة لـClaude Code تُخرج الوثائق العربية في Word وPDF سليمةَ الاتجاه من اليمين
 إلى اليسار، في Word الحقيقي وعلى الورق.
 
+![Dates and file numbers in Microsoft Word, before and after](before-after.png)
+
+```bash
+npx skills add atlashub2026-ux/arabic-rtl-docs-skill
+```
+
 ## What it covers
 
 - the five places where Word needs a direction setting
@@ -20,7 +26,7 @@ generator) and `check_docx.py` (direction checker).
 
 ## Install / التثبيت
 
-Copy the folder `skills/arabic-rtl-docs` into `~/.claude/skills/`
+Use the command above, or copy the folder `skills/arabic-rtl-docs` into `~/.claude/skills/`
 (Windows: `%USERPROFILE%\.claude\skills\`).
 
 انسخ المجلد `skills/arabic-rtl-docs` إلى مجلد المهارات أعلاه.
